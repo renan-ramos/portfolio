@@ -97,10 +97,14 @@
     "email": "Email",
     "message": "Message",
     "send": "Send message",
+    "sending": "Sending…",
+    "subject": "Portfolio contact from {name}",
+    "sent": "Thanks! Your message was sent.",
     "errors": {
       "required": "This field is required.",
       "invalidEmail": "Enter a valid email address.",
-      "tooLong": "This text is too long."
+      "tooLong": "This text is too long.",
+      "sendFailed": "Your message couldn't be sent. Please try again."
     }
   },
   "application": {
