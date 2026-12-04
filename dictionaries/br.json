@@ -97,10 +97,14 @@
     "email": "E-mail",
     "message": "Mensagem",
     "send": "Enviar mensagem",
+    "sending": "Enviando…",
+    "subject": "Contato pelo portfólio: {name}",
+    "sent": "Obrigado! Sua mensagem foi enviada.",
     "errors": {
       "required": "Este campo é obrigatório.",
       "invalidEmail": "Informe um e-mail válido.",
-      "tooLong": "Este texto é muito longo."
+      "tooLong": "Este texto é muito longo.",
+      "sendFailed": "Não foi possível enviar sua mensagem. Tente novamente."
     }
   },
   "application": {
